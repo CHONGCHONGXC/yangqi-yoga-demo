@@ -69,6 +69,32 @@
     min-height:0;
   }
 }
+
+/* mobile switch affordance · 置于画面上方偏下的中间 */
+@media (max-width:760px){
+  #studio .mobile #peek{
+    top:clamp(48px,8vh,72px);
+    left:50%;
+    right:auto;
+    transform:translateX(-50%);
+    width:auto;
+    min-width:62px;
+    height:30px;
+    min-height:30px;
+    padding:0 14px;
+    border-color:#ffffff70;
+    background:#24231e9c;
+    font-size:0;
+    letter-spacing:.12em;
+  }
+  #studio[data-palette=rouge] .mobile #peek{background:#401d2d9c;}
+  #studio .mobile #peek:before{
+    content:'切换';
+    font:500 13px/1 var(--ch);
+    letter-spacing:.16em;
+    transform:none;
+  }
+}
 </style>
 </head>
 <body>
