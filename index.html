@@ -96,24 +96,6 @@
     transform:none;
   }
 }
-/* 两个专业版在目录中保留清晰身份，五版仍然全部可进入 */
-#gallery button[data-v="B"]::after,
-#gallery button[data-v="C"]::after{
-  content:'专业版';
-  position:absolute;
-  top:12px;
-  right:12px;
-  z-index:2;
-  padding:4px 8px;
-  border:1px solid rgba(255,255,255,.56);
-  border-radius:999px;
-  color:#fffef8;
-  background:rgba(31,32,30,.52);
-  font:500 11px/1 var(--ch);
-  letter-spacing:.12em;
-  backdrop-filter:blur(10px);
-}
-
 
 /* final mobile switch placement: fixed to the phone viewport, never trapped in the zero-height chrome row */
 @media (max-width:760px){
