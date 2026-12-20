@@ -114,6 +114,20 @@
   backdrop-filter:blur(10px);
 }
 
+
+/* final mobile switch placement: fixed to the phone viewport, never trapped in the zero-height chrome row */
+@media (max-width:760px){
+  #studio .mobile #peek{
+    position:fixed!important;
+    top:50vh!important;
+    top:50dvh!important;
+    left:10px!important;
+    right:auto!important;
+    transform:translateY(-50%)!important;
+    z-index:2147482000!important;
+  }
+  #studio .mobile #peek::before{content:'切换'!important;display:block!important;font:500 13px/1 var(--ch)!important;letter-spacing:.14em!important;transform:none!important;}
+}
 </style>
 </head>
 <body>
